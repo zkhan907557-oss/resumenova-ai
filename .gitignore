@@ -1,0 +1,14 @@
+node_modules
+.next
+.env.local
+.env
+build_cmd.log
+build_telemetry.log
+debug_build.log
+next.log
+next_build.log
+next_clean.log
+next_dev_output.log
+next_server.log
+lint.txt
+old_backup
